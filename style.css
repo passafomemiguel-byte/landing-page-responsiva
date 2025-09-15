@@ -1,0 +1,86 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: url(./assets/imagemperfeita.jpg) no-repeat top center/cover;
+}
+
+body * {
+  font-family: "inter", sans-serif;
+  color: #ffffff;
+}
+
+#profile {
+  text-align: center;
+  padding: 24px;
+}
+
+#container {
+  width: 360px;
+  border: 10px;
+  border: pink 1px;
+  margin: 56px auto 0px;
+  padding: 0 24px;
+}
+
+#profile img {
+  size: 5px;
+  display: block;
+  width: 150px;
+  height: 150px;
+  margin-right: auto;
+  margin-left: auto;
+  border: 1.5px solid gray;
+  border-radius: 1000px;
+}
+#profile p {
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 24px;
+  display: center;
+  margin-top: 8px;
+  margin-left: 9, 5px;
+  margin-right: 9, 5px;
+}
+
+ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 24px;
+}
+
+ul li a {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 16px 24px;
+  background-color: rgb(175, 170, 170);
+  border: 1px solid rgba(63, 63, 63, 0.658);
+  border-radius: 8px;
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  text-decoration: none;
+  font-weight: 500;
+  transition: background 0.2s;
+}
+
+ul li a:hover {
+  background-color: white;
+  border: 1.5px solid gray;
+  color: black;
+}
+
+#midia {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  padding: 24px 0;
+  font-size: 24px;
+  color: black;
+}
